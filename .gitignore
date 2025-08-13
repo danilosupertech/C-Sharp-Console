@@ -1,0 +1,64 @@
+# =========================
+# Arquivos temporários do Visual Studio
+# =========================
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# =========================
+# Pastas de compilação
+# =========================
+bin/
+obj/
+[Bb]uild/
+[Bb]uilds/
+
+# =========================
+# Arquivos de cache e indexação
+# =========================
+*.ilk
+*.meta
+*.obj
+*.pdb
+*.cache
+*.log
+*.tlog
+
+# =========================
+# Arquivos temporários do sistema
+# =========================
+[Tt]humbs.db
+[Dd]esktop.ini
+*.tmp
+*.temp
+
+# =========================
+# Configurações locais que não devem ir para o repositório
+# =========================
+*.local
+*.vscode
+*.DotSettings.user
+
+# =========================
+# Testes e relatórios
+# =========================
+TestResults/
+*.coverage
+*.coveragexml
+
+# =========================
+# Arquivos do pacote NuGet
+# =========================
+*.nupkg
+*.snupkg
+# Pasta do cache do NuGet
+packages/
+*.nuspec
+
+# =========================
+# Outras IDEs/editores
+# =========================
+.idea/
+*.iml
